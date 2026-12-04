@@ -1,5 +1,5 @@
 {
-  "request_time": "2026-12-03 06:14:57",
+  "request_time": "2026-12-04 14:19:12",
   "data_date": "last month (~30 days)",
   "sites": [
     {
@@ -112,7 +112,7 @@
     },
     {
       "siteId": 100006267,
-      "pedestrian count": 264310,
+      "pedestrian count": 264469,
       "bike count": 0,
       "name": "Grafton Street/CompuB"
     },
