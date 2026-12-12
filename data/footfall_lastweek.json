@@ -1,5 +1,5 @@
 {
-  "request_time": "2026-12-11 22:52:55",
+  "request_time": "2026-12-12 21:33:51",
   "data_date": "last week (7 days)",
   "sites": [
     {
@@ -87,16 +87,16 @@
       "name": "Dawson Street/Molesworth"
     },
     {
+      "siteId": 100006267,
+      "pedestrian count": 73011,
+      "bike count": 0,
+      "name": "Grafton Street/CompuB"
+    },
+    {
       "siteId": 100030848,
       "pedestrian count": 67464,
       "bike count": 0,
       "name": "Grafton st/Monsoon"
-    },
-    {
-      "siteId": 100006267,
-      "pedestrian count": 54736,
-      "bike count": 0,
-      "name": "Grafton Street/CompuB"
     },
     {
       "siteId": 100006278,
