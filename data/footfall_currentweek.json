@@ -1,130 +1,130 @@
 {
-  "request_time": "2026-12-17 12:23:02",
+  "request_time": "2026-12-18 11:58:59",
   "data_date": "current week (YTD)",
   "sites": [
     {
       "siteId": 100007793,
-      "pedestrian count": 75244,
+      "pedestrian count": 101846,
       "bike count": 0,
       "name": "Grafton Street / Nassau Street / Suffolk Street"
     },
     {
       "siteId": 100001297,
-      "pedestrian count": 75200,
+      "pedestrian count": 101832,
       "bike count": 0,
       "name": "Westmoreland WEST old"
     },
     {
       "siteId": 100030847,
-      "pedestrian count": 73229,
+      "pedestrian count": 96751,
       "bike count": 0,
       "name": "Westmoreland Street West/Carrolls"
     },
     {
       "siteId": 100007794,
-      "pedestrian count": 68955,
+      "pedestrian count": 89536,
       "bike count": 0,
       "name": "College Green/Bank Of Ireland"
     },
     {
       "siteId": 100001484,
-      "pedestrian count": 55981,
+      "pedestrian count": 74367,
       "bike count": 0,
       "name": "O'Connell St/Pennys"
     },
     {
       "siteId": 100007778,
-      "pedestrian count": 52481,
+      "pedestrian count": 70754,
       "bike count": 0,
       "name": "O'Connell St/Parnell St/AIB"
     },
     {
       "siteId": 100050526,
-      "pedestrian count": 51169,
+      "pedestrian count": 69430,
       "bike count": 0,
       "name": "College st/Westmoreland st"
     },
     {
       "siteId": 100001485,
-      "pedestrian count": 49062,
+      "pedestrian count": 61535,
       "bike count": 0,
       "name": "O'Connell st/Princes st North"
     },
     {
       "siteId": 100050525,
-      "pedestrian count": 43706,
+      "pedestrian count": 60843,
       "bike count": 0,
       "name": "College Green/Church Lane"
     },
     {
-      "siteId": 100050524,
-      "pedestrian count": 43034,
-      "bike count": 0,
-      "name": "Bachelors walk/Bachelors way (Counter nonrepsonsive - Removed to return to supplier)"
-    },
-    {
       "siteId": 100030846,
-      "pedestrian count": 42672,
+      "pedestrian count": 55794,
       "bike count": 0,
       "name": "Liffey st/Halfpenny Bridge"
     },
     {
+      "siteId": 100050524,
+      "pedestrian count": 55488,
+      "bike count": 0,
+      "name": "Bachelors walk/Bachelors way (Counter nonrepsonsive - Removed to return to supplier)"
+    },
+    {
       "siteId": 100007101,
-      "pedestrian count": 38952,
+      "pedestrian count": 51797,
       "bike count": 0,
       "name": "Dame Street/Londis"
     },
     {
-      "siteId": 100030848,
-      "pedestrian count": 35136,
-      "bike count": 0,
-      "name": "Grafton st/Monsoon"
-    },
-    {
       "siteId": 100006286,
-      "pedestrian count": 35122,
+      "pedestrian count": 49581,
       "bike count": 0,
       "name": "D'olier st/Burgh Quay"
     },
     {
       "siteId": 100007092,
-      "pedestrian count": 32159,
+      "pedestrian count": 47754,
       "bike count": 0,
       "name": "Dawson Street/Molesworth"
     },
     {
+      "siteId": 100030848,
+      "pedestrian count": 46596,
+      "bike count": 0,
+      "name": "Grafton st/Monsoon"
+    },
+    {
       "siteId": 100006267,
-      "pedestrian count": 26642,
+      "pedestrian count": 36043,
       "bike count": 0,
       "name": "Grafton Street/CompuB"
     },
     {
       "siteId": 100006278,
-      "pedestrian count": 17628,
+      "pedestrian count": 23500,
       "bike count": 0,
       "name": "Talbot st/Guineys"
     },
     {
       "siteId": 100063163,
-      "pedestrian count": 14184,
+      "pedestrian count": 14261,
       "bike count": 0,
       "name": "Grand Canal st upp/Clanwilliam place/Google"
     },
     {
       "siteId": 100006259,
-      "pedestrian count": 8379,
+      "pedestrian count": 11309,
       "bike count": 0,
       "name": "Aston Quay/Fitzgeralds"
     },
     {
       "siteId": 100064763,
-      "pedestrian count": 107,
-      "bike count": 566,
+      "pedestrian count": 128,
+      "bike count": 686,
       "name": "Portmarnock Greenway"
     },
     {
       "siteId": 100049327,
-      "pedestrian count": 41,
+      "pedestrian count": 85,
       "bike count": 0,
       "name": "Round Tower Upstairs"
     },
@@ -197,7 +197,7 @@
     {
       "siteId": 100023988,
       "pedestrian count": 0,
-      "bike count": 2049,
+      "bike count": 2611,
       "name": "Rock Road Totem (2 way cycle track)"
     },
     {
@@ -209,13 +209,13 @@
     {
       "siteId": 100027167,
       "pedestrian count": 0,
-      "bike count": 6181,
+      "bike count": 8090,
       "name": "Clonskeagh Totem"
     },
     {
       "siteId": 100027179,
       "pedestrian count": 0,
-      "bike count": 11315,
+      "bike count": 14865,
       "name": "Grove Road Totem"
     },
     {
@@ -233,7 +233,7 @@
     {
       "siteId": 100034543,
       "pedestrian count": 0,
-      "bike count": 4901,
+      "bike count": 6468,
       "name": "North Strand Rd S/B"
     },
     {
@@ -245,19 +245,19 @@
     {
       "siteId": 100034545,
       "pedestrian count": 0,
-      "bike count": 4913,
+      "bike count": 6402,
       "name": "Charleville Mall"
     },
     {
       "siteId": 100041484,
       "pedestrian count": 0,
-      "bike count": 193,
+      "bike count": 242,
       "name": "Wyattville Rd - Bicycles Towards N11"
     },
     {
       "siteId": 100041485,
       "pedestrian count": 0,
-      "bike count": 164,
+      "bike count": 221,
       "name": "Wyattville Rd - Bicycles From N11"
     },
     {
@@ -281,7 +281,7 @@
     {
       "siteId": 100046611,
       "pedestrian count": 0,
-      "bike count": 8792,
+      "bike count": 11440,
       "name": "Guild Street"
     },
     {
@@ -353,13 +353,13 @@
     {
       "siteId": 100059508,
       "pedestrian count": 0,
-      "bike count": 1030,
+      "bike count": 1249,
       "name": "Coast Road Totem"
     },
     {
       "siteId": 100059509,
       "pedestrian count": 0,
-      "bike count": 1591,
+      "bike count": 1983,
       "name": "Castleknock Totem"
     },
     {
@@ -449,7 +449,7 @@
     {
       "siteId": 100064636,
       "pedestrian count": 0,
-      "bike count": 1210,
+      "bike count": 1543,
       "name": "Morton Stadium Swords"
     },
     {
@@ -473,7 +473,7 @@
     {
       "siteId": 300014833,
       "pedestrian count": 0,
-      "bike count": 436,
+      "bike count": 558,
       "name": "Drumcondra Cyclists Inbound"
     },
     {
@@ -485,13 +485,13 @@
     {
       "siteId": 300017046,
       "pedestrian count": 0,
-      "bike count": 2761,
+      "bike count": 3482,
       "name": "Clontarf - Pebble Beach Carpark"
     },
     {
       "siteId": 300017047,
       "pedestrian count": 0,
-      "bike count": 1625,
+      "bike count": 2005,
       "name": "Clontarf - James Larkin Rd"
     },
     {
@@ -503,13 +503,13 @@
     {
       "siteId": 300020592,
       "pedestrian count": 0,
-      "bike count": 1213,
+      "bike count": 1582,
       "name": "Griffith Avenue (Clare Rd Side)"
     },
     {
       "siteId": 300020593,
       "pedestrian count": 0,
-      "bike count": 521,
+      "bike count": 722,
       "name": "Griffith Avenue (Lane Side)"
     },
     {
@@ -527,7 +527,7 @@
     {
       "siteId": 300050015,
       "pedestrian count": 0,
-      "bike count": 4093,
+      "bike count": 5016,
       "name": "Connolly Station Totem"
     },
     {
