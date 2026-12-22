@@ -1,5 +1,5 @@
 {
-  "request_time": "2026-12-21 14:15:07",
+  "request_time": "2026-12-22 13:30:02",
   "data_date": "last week (7 days)",
   "sites": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "siteId": 100007794,
-      "pedestrian count": 163838,
+      "pedestrian count": 164292,
       "bike count": 0,
       "name": "College Green/Bank Of Ireland"
     },
@@ -82,7 +82,7 @@
     },
     {
       "siteId": 100006286,
-      "pedestrian count": 88565,
+      "pedestrian count": 88799,
       "bike count": 0,
       "name": "D'olier st/Burgh Quay"
     },
@@ -115,6 +115,12 @@
       "pedestrian count": 14261,
       "bike count": 0,
       "name": "Grand Canal st upp/Clanwilliam place/Google"
+    },
+    {
+      "siteId": 100041487,
+      "pedestrian count": 4782,
+      "bike count": 586,
+      "name": "Wyattville Rd At Park Gates (Replacement Loops Required 03.09.26)"
     },
     {
       "siteId": 100064763,
@@ -265,12 +271,6 @@
       "pedestrian count": 0,
       "bike count": 0,
       "name": "Wyattville Road At Steps (Decommissioned Counter - Historical Data Only)"
-    },
-    {
-      "siteId": 100041487,
-      "pedestrian count": 0,
-      "bike count": 0,
-      "name": "Wyattville Rd At Park Gates (Replacement Loops Required 03.09.26)"
     },
     {
       "siteId": 100043587,
