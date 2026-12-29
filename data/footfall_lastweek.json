@@ -1,5 +1,5 @@
 {
-  "request_time": "2026-12-28 15:36:48",
+  "request_time": "2026-12-29 14:33:44",
   "data_date": "last week (7 days)",
   "sites": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "siteId": 100050524,
-      "pedestrian count": 65075,
+      "pedestrian count": 65268,
       "bike count": 0,
       "name": "Bachelors walk/Bachelors way (Counter nonrepsonsive - Removed to return to supplier)"
     },
